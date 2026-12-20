@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №6. Тригонометрические формулы — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №6. Тригонометрические формулы.</h1>
+    <p class="meta"><strong>Дата:</strong> 23.09.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <h2>1. Формула косинуса разности</h2>
+    <p>$\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta$.</p>
+    <p>Свойства чётности: $\sin(-\alpha)=-\sin\alpha$, $\cos(-\alpha)=\cos\alpha$.</p>
+    <p>Например, $\sin\dfrac{\pi}{6}=\dfrac12$, $\sin\left(-\dfrac{\pi}{6}\right)=-\dfrac12$.</p>
+
+    <figure>
+      <img src="../images/lekciya-06-foto-1.jpg" alt="Фото 1 — окружность с точками π/6 и −π/6">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <h2>2. Формулы сложения</h2>
+    <p>$\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta$.</p>
+    <p>$\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta$.</p>
+    <p>$\sin(\alpha-\beta)=\sin\alpha\cos\beta-\cos\alpha\sin\beta$.</p>
+    <p>$\operatorname{tg}(\alpha+\beta)=\dfrac{\operatorname{tg}\alpha+\operatorname{tg}\beta}{1-\operatorname{tg}\alpha\operatorname{tg}\beta}$.</p>
+    <p>$\operatorname{tg}(\alpha-\beta)=\dfrac{\operatorname{tg}\alpha-\operatorname{tg}\beta}{1+\operatorname{tg}\alpha\operatorname{tg}\beta}$.</p>
+    <p>$\operatorname{ctg}(\alpha+\beta)=\dfrac{\operatorname{ctg}\alpha\operatorname{ctg}\beta-1}{\operatorname{ctg}\alpha+\operatorname{ctg}\beta}$.</p>
+    <p>$\operatorname{ctg}(\alpha-\beta)=\dfrac{\operatorname{ctg}\alpha\operatorname{ctg}\beta+1}{\operatorname{ctg}\beta-\operatorname{ctg}\alpha}$.</p>
+
+    <h2>3. Формулы двойного угла</h2>
+    <p>$\sin2\alpha=2\sin\alpha\cos\alpha$.</p>
+    <p>$\cos2\alpha=\cos^2\alpha-\sin^2\alpha=2\cos^2\alpha-1=1-2\sin^2\alpha$.</p>
+    <p>$\operatorname{tg}2\alpha=\dfrac{2\operatorname{tg}\alpha}{1-\operatorname{tg}^2\alpha}$.</p>
+    <p>$\operatorname{ctg}2\alpha=\dfrac{\operatorname{ctg}^2\alpha-1}{2\operatorname{ctg}\alpha}$.</p>
+
+    <h2>4. Тройной аргумент</h2>
+    <p>$\sin3\alpha=\sin(2\alpha+\alpha)=\sin2\alpha\cos\alpha+\cos2\alpha\sin\alpha=2\sin\alpha\cos^2\alpha+(1-2\sin^2\alpha)\sin\alpha=3\sin\alpha-4\sin^3\alpha$.</p>
+    <p>(В конспекте промежуточные преобразования записаны с описками; итоговая формула: $\sin3\alpha=3\sin\alpha-4\sin^3\alpha$.)</p>
+
+    <h2>5. Простейшие уравнения и окружность</h2>
+    <p>Пример: $\sin x=\dfrac12$.</p>
+    <p>На тригонометрической окружности отмечаются точки с ординатой $\dfrac12$:</p>
+    <p>$x=\dfrac{\pi}{6}+2\pi n$, $x=\dfrac{5\pi}{6}+2\pi n$, $n\in\mathbb Z$.</p>
+    <p>$\sin x=1\Rightarrow x=\dfrac{\pi}{2}+2\pi n$.</p>
+
+    <figure>
+      <img src="../images/lekciya-06-foto-3.jpg" alt="Фото 3 — окружность для sin x = 1/2">
+      <figcaption>Фото 3</figcaption>
+    </figure>
+
+    <p>Первое знакомство с функциями: $y=\cos x$ и $y=\sin x$.</p>
+
+    <figure>
+      <img src="../images/lekciya-06-foto-2.jpg" alt="Фото 2 — графики y = cos x и y = sin x">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

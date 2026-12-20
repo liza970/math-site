@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №1. Функции. Графики функций — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №1. Функции. Графики функций. Построение элементарных функций.</h1>
+    <p class="meta"><strong>Дата:</strong> 03.09.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <h2>1</h2>
+    <p>$x^2-5x-6=0$. Решим через теорему Виета:</p>
+    <p>$x_1+x_2=5$, $x_1\cdot x_2=-6$.</p>
+    <p>$x^2-5x-6\ge0$.</p>
+    <p>$ax^2+bx+c=a(x-x_1)(x-x_2)$, где $x_1$ и $x_2$ — корни.</p>
+    <p>$(x-6)(x+1)\ge0$.</p>
+
+    <figure>
+      <img src="../images/lekciya-01-foto-1.jpg" alt="Фото 1 — числовая прямая, метод интервалов">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <p>Ответ: $x\in(-\infty;-1]\cup[6,+\infty)$.</p>
+
+    <h2>2</h2>
+    <p>$y=|x-1|+2$.</p>
+    <p>Мы уже знаем, что $|x|=x$, когда $x\ge0$; если $x&lt;0$, то $|-x|=(-x)=x$.</p>
+    <p>Найдём оба варианта и построим график:</p>
+    <p>1) $x-1\ge0$, $x\ge0$: $y=x+1$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>1</td><td>3</td></tr>
+      <tr><th>$y$</th><td>2</td><td>4</td></tr>
+    </table>
+    <p>2) $x-1&lt;0$, $x&lt;1$: $y=-(x-1)+2$, $y=-x+3$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>1</td><td>0</td></tr>
+      <tr><th>$y$</th><td>2</td><td>3</td></tr>
+    </table>
+
+    <figure>
+      <img src="../images/lekciya-01-foto-2.jpg" alt="Фото 2 — график y = |x - 1| + 2">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+    <h2>3</h2>
+    <p>$y=\dfrac{(x^2-1)(x^2-5x+6)}{x^2-x-2}$.</p>
+    <p>Построим график:</p>
+    <p>$y=\dfrac{(x-1)(x+1)(x-2)(x-3)}{(x-2)(x+1)}$.</p>
+    <p>$y=(x-1)(x-3)$.</p>
+    <p>$y=x^2-4x+3$.</p>
+    <p>1) $a=1\Rightarrow$ ветви вверх.</p>
+    <p>2) $x_{\text{вершин}}=-\dfrac{b}{2a}=\dfrac{4}{2}=2$, $y_{\text{вершин}}=-1$.</p>
+    <p>3) Найти корни: нули $x_1=1$, $x_2=3$.</p>
+    <p>4)</p>
+    <table class="values">
+      <tr><th>$x$</th><td>-1</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+      <tr><th>$y$</th><td>8</td><td>3</td><td>0</td><td>1</td><td>0</td><td>3</td><td>8</td></tr>
+    </table>
+
+    <figure>
+      <img src="../images/lekciya-01-foto-3.jpg" alt="Фото 3 — график дробно-рациональной функции">
+      <figcaption>Фото 3</figcaption>
+    </figure>
+
+    <h2>4</h2>
+    <p>$y=|2x-4|+|x+3|-5$.</p>
+    <p>1) $x\le-3$:</p>
+    <p>$y=-(2x-4)-(x+3)-5$</p>
+    <p>$y=-2x+4-x-3-5$</p>
+    <p>$y=-3x-4$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>-3</td><td>-4</td></tr>
+      <tr><th>$y$</th><td>5</td><td>8</td></tr>
+    </table>
+    <p>2) $-3&lt;x&lt;2$:</p>
+    <p>$y=-(2x-4)+x+3-5$</p>
+    <p>$y=-2x+4+x-2$</p>
+    <p>$y=-x+2$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>-3</td><td>2 (выкол. точка)</td></tr>
+      <tr><th>$y$</th><td>5</td><td>0</td></tr>
+    </table>
+    <p>3) $x\ge2$:</p>
+    <p>$y=2x-4+x+3-5$</p>
+    <p>$y=3x-6$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>2</td><td>3</td></tr>
+      <tr><th>$y$</th><td>0</td><td>3</td></tr>
+    </table>
+
+    <figure>
+      <img src="../images/lekciya-01-foto-4.jpg" alt="Фото 4 — график y = |2x - 4| + |x + 3| - 5">
+      <figcaption>Фото 4</figcaption>
+    </figure>
+
+    <h2>5</h2>
+    <p>$|x|+|y|=1$.</p>
+    <p>1) $x\ge0$, $y\ge0$: $x+y=1$, $y=1-x$.</p>
+    <p>2) $x&lt;0$, $y&lt;0$: $-x-y=-1$, $y=-x-1$.</p>
+
+    <figure>
+      <img src="../images/lekciya-01-foto-5.jpg" alt="Фото 5 — ромб |x| + |y| = 1">
+      <figcaption>Фото 5</figcaption>
+    </figure>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №8. Тригонометрические уравнения — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №8. Решение тригонометрических уравнений. Тригонометрическое уравнение первого рода (однородное тригонометрическое уравнение в 1-й степени).</h1>
+    <p class="meta"><strong>Дата:</strong> 30.09.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <p>Уравнение вида $A\sin x+B\cos x=0$ называют уравнением 1 типа ($A$ и $B$ — числа).</p>
+    <p>Разделим обе части на $\cos x$:</p>
+    <p>$A\dfrac{\sin x}{\cos x}+B\dfrac{\cos x}{\cos x}=0$.</p>
+    <p>$A\operatorname{tg}x+B=0$.</p>
+    <p>$\operatorname{tg}x=-\dfrac{B}{A}$.</p>
+
+    <p><strong>Доказательство от противного.</strong> Докажем, что $\cos x\ne0$!</p>
+    <p>Предположим, что $\cos x=0$.</p>
+    <p>$A\sin x=0$, $\sin x=0$.</p>
+    <p>Противоречие: такого быть не может, т.к. тогда не выполнимо основное тригоном. тождество.</p>
+    <p>Значит, предположение неверно. $\cos x\ne0$!</p>
+
+    <figure>
+      <img src="../images/lekciya-08-foto-3.jpg" alt="Фото 3 — чертёж к однородному уравнению 1-го типа">
+      <figcaption>Фото 3</figcaption>
+    </figure>
+
+    <p><strong>Однородное тригоном. уравнение 2-ой степени.</strong></p>
+    <p>Уравнение вида $A\sin^2 x+B\sin x\cos x+C\cos^2 x=0$ называют 2 типом.</p>
+    <p>Разделим обе части на $\cos^2 x$:</p>
+    <p>$A\dfrac{\sin^2 x}{\cos^2 x}+B\dfrac{\sin x\cos x}{\cos^2 x}+C\dfrac{\cos^2 x}{\cos^2 x}=0$.</p>
+    <p>$A\operatorname{tg}^2 x+B\operatorname{tg}x+C=0$.</p>
+    <p>Пусть $\operatorname{tg}x=t$: $At^2+Bt+C=0$.</p>
+
+    <h2>а) $2\sin^3 x=\sqrt2\cos^2 x+2\sin x$, $[-4\pi;-5\pi/2]$</h2>
+    <p>$2\sin^3 x=\sqrt2(1-\sin^2 x)+2\sin x$.</p>
+    <p>$2\sin^3 x=\sqrt2-\sqrt2\sin^2 x+2\sin x$.</p>
+    <p>$2\sin^3 x+\sqrt2\sin^2 x-2\sin x-\sqrt2=0$.</p>
+    <p>$\sin^2 x(2\sin x+\sqrt2)-(2\sin x+\sqrt2)=0$.</p>
+    <p>$(2\sin x+\sqrt2)(\sin^2 x-1)=0$.</p>
+    <p>$2\sin x+\sqrt2=0$ или $\sin^2 x-1=0$.</p>
+    <p>$\sin x=-\sqrt2/2$ или $\sin^2 x=1$.</p>
+    <p>$\sin x=\pm1$.</p>
+    <p>$\left[\begin{array}{l} x_1=-\pi/4+2\pi n,\ n\in\mathbb Z \\ x_2=-3\pi/4+2\pi n,\ n\in\mathbb Z \end{array}\right.$</p>
+    <p>$x=\pm\pi/2+2\pi n$, $n\in\mathbb Z$.</p>
+    <p>$x_1=-3\pi+\pi/4=-11\pi/4$.</p>
+    <p>$x_2=-3\pi-\pi/2=-7\pi/2$.</p>
+
+    <figure>
+      <img src="../images/lekciya-08-foto-2.jpg" alt="Фото 2 — окружность к заданию а">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+    <h2>б) $2\sin(2x+\pi/6)-\cos x=\sqrt3\sin2x-1$, $[5\pi/2;4\pi]$</h2>
+    <p>$2(\sin2x\cos\pi/6+\sin\pi/6\cos2x)-\cos x-\sqrt3\sin2x+1=0$.</p>
+    <p>$2\sin2x\cdot\sqrt3/2+2\cdot1/2\cdot\cos2x-\cos x-\sqrt3\sin2x+1=0$.</p>
+    <p>$\sqrt3\sin2x+\cos2x-\cos x-\sqrt3\sin2x+1=0$.</p>
+    <p>$\cos2x-\cos x+1=0$.</p>
+    <p>$2\cos^2 x-1-\cos x+1=0$.</p>
+    <p>$2\cos^2 x-\cos x=0$.</p>
+    <p>$\cos x(2\cos x-1)=0$.</p>
+    <p>$\cos x=0$ или $\cos x=1/2$.</p>
+    <p>$x=\pi/2+\pi n$, $n\in\mathbb Z$; $x=\pm\pi/3+2\pi n$, $n\in\mathbb Z$.</p>
+    <p>$x_1=7\pi/2$.</p>
+    <p>$x_2=5\pi/2$.</p>
+    <p>$x_3=4\pi-\pi/3=11\pi/3$.</p>
+
+    <figure>
+      <img src="../images/lekciya-08-foto-4.jpg" alt="Фото 4 — окружность к заданию б">
+      <figcaption>Фото 4</figcaption>
+    </figure>
+
+    <h2>в) $\sin x+2\sin(2x+\pi/6)=\sqrt3\sin2x+1$, $[-7\pi/2;-2\pi]$</h2>
+    <p>$\sin x+2(\sin2x\cos\pi/6+\sin\pi/6\cos2x)=\sqrt3\sin2x+1$.</p>
+    <p>$\sin x+2(\sin2x\cdot\sqrt3/2+\cos2x\cdot1/2)=\sqrt3\sin2x+1$.</p>
+    <p>$\sin x+\sqrt3\sin2x+\cos2x-\sqrt3\sin2x-1=0$.</p>
+    <p>$\sin x+\cos2x-1=0$.</p>
+    <p>$\cos2x-1=-2\sin^2 x$.</p>
+    <p>$\sin x-2\sin^2 x=0$.</p>
+    <p>$\sin x(1-2\sin x)=0$.</p>
+    <p>$\sin x=0$: $x=\pi n$, $n\in\mathbb Z$.</p>
+    <p>$1-2\sin x=0$: $\sin x=1/2$; $\left[\begin{array}{l} x_1=\pi/6+2\pi n \\ x_2=5\pi/6+2\pi n \end{array}\right.$, $n\in\mathbb Z$.</p>
+    <p>$x_1=-2\pi$.</p>
+    <p>$x_2=-3\pi$.</p>
+    <p>$x_3=-3\pi-\pi/6=-19\pi/6$.</p>
+
+    <figure>
+      <img src="../images/lekciya-08-foto-1.jpg" alt="Фото 1 — окружность к заданию в">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

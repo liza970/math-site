@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №23. Деление: z₁/z₂ = (r₁(cos φ₁ + i sin φ₁)) / (r₂(cos φ₂ + i sin φ₂)) = z₁/z₂ = r₁/r₂ (cos(φ₁ - φ₂) + i sin(φ₁ - φ₂)) — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №23. Деление: z₁/z₂ = (r₁(cos φ₁ + i sin φ₁)) / (r₂(cos φ₂ + i sin φ₂)) = z₁/z₂ = r₁/r₂ (cos(φ₁ - φ₂) + i sin(φ₁ - φ₂)). Геометрическая интерпретация умножения и деления комплексных чисел. Вывод формулы синуса и косинуса трех φ (3φ). Решение квадратных уравнений. Извлечение корня n степени из комплексных чисел. Решение иррациональных уравнений и неравенств.</h1>
+    <p class="meta"><strong>Дата:</strong> 14.12.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <p>Деление: $\dfrac{z_1}{z_2} = \dfrac{r_1(\cos\varphi_1 + i\sin\varphi_1)}{r_2(\cos\varphi_2 + i\sin\varphi_2)} = \dfrac{z_1}{z_2} = \dfrac{r_1}{r_2}(\cos(\varphi_1 - \varphi_2) + i\sin(\varphi_1 - \varphi_2))$.</p>
+
+    <h2>Геометрическая интерпретация умножения и деления комплексных чисел</h2>
+
+    <figure>
+      <img src="../images/lekciya-23-foto-1.jpg" alt="Фото 1 — геометрическая интерпретация умножения и деления комплексных чисел">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <h2>Вывод формулы синуса и косинуса трех $\varphi$ ($3\varphi$)</h2>
+    <p>Пусть $z = (\cos\varphi + i\sin\varphi)$.</p>
+    <p>$z^3 = (\cos\varphi + i\sin\varphi)^3 = \cos3\varphi + i\sin3\varphi$.</p>
+    <p>$(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$.</p>
+    <p>$\cos3\varphi + i\sin3\varphi = \cos^3\varphi + 3\cos^2\varphi\cdot i\sin\varphi + 3\cos\varphi\cdot(i\sin\varphi)^2 + (i\sin\varphi)^3 = \cos^3\varphi + i\cdot3\cos^2\varphi\sin\varphi - 3\cos\varphi\sin^2\varphi - i\sin^3\varphi = \cos^3\varphi - 3\cos\varphi\sin^2\varphi + i(3\cos^2\varphi\sin\varphi - \sin^3\varphi)$.</p>
+    <p>$\cos3\varphi = \cos^3\varphi - 3\cos\varphi\sin^2\varphi$.</p>
+    <p>$\sin3\varphi = 3\cos^2\varphi\sin\varphi - \sin^3\varphi$.</p>
+    <p>$\cos3\varphi = \cos^3\varphi - 3\cos\varphi(1 - \cos^2\varphi) = \cos^3\varphi - 3\cos\varphi + 3\cos^3\varphi = 4\cos^3\varphi - 3\cos\varphi$.</p>
+    <p>$\sin3\varphi = 3(1 - \sin^2\varphi)\cdot\sin\varphi - \sin^3\varphi = 3\sin\varphi - 3\sin^3\varphi - \sin^3\varphi = 3\sin\varphi - 4\sin^3\varphi = -3\sin^3\varphi + 2\sin\varphi$.</p>
+
+    <h2>Решение квадратных уравнений</h2>
+    <p>$x^2 + 4x + 5 = 0$.</p>
+    <p>$D = 16 - 4\cdot5 = -4$.</p>
+    <p>$x_1 = \dfrac{-4 + \sqrt{-4}}{2} = \dfrac{-4 + 2i}{2} = -2 + i$.</p>
+    <p>$x_2 = \dfrac{-4 - \sqrt{-4}}{2} = \dfrac{-4 - 2i}{2} = -2 - i$.</p>
+
+    <h2>Извлечение корня $n$ степени из комплексных чисел</h2>
+    <p>Пусть есть ур-е $u^n = z \Rightarrow u = \sqrt[n]{z}$.</p>
+    <p>Корень $n$ степени из $z$ извлекается по обобщенной формуле Муавра:</p>
+    <p>$u_k = \sqrt[n]{r}\left(\cos\left(\dfrac{\varphi + 2\pi k}{n}\right) + i\sin\left(\dfrac{\varphi + 2\pi k}{n}\right)\right)$, где $k = 0\ldots n-1$, $n$ шт.</p>
+    <p>$\sqrt1 = \sqrt1(\cos0 + i\sin0)$.</p>
+    <p>$u_k = \sqrt1\left(\cos\left(\dfrac{0 + 2\pi k}{2}\right) + i\sin\left(\dfrac{0 + 2\pi k}{2}\right)\right)$, $k = 0, 1$.</p>
+    <p>$u_0 = 1(\cos0 + i\sin0) = 1$.</p>
+    <p>$u_1 = 1\left(\cos\left(\dfrac{0 + 2\pi}{2}\right) + i\sin\left(\dfrac{0 + 2\pi}{2}\right)\right) = \cos\pi + i\sin\pi = -1$.</p>
+
+    <p>$\sqrt{-8 + 8\sqrt3 i} = \sqrt{16}(\cos2\pi/3 + i\sin2\pi/3)$.</p>
+    <p>$r = \sqrt{(-8)^2 + (8\sqrt3)^2} = \sqrt{64 + 192} = 16$.</p>
+    <p>$\begin{cases} \cos\varphi = -8/16 = -1/2 \\ \sin\varphi = 8\sqrt3/16 = \sqrt3/2 \end{cases}\Rightarrow\varphi = 2\pi/3 + 2\pi n$.</p>
+    <p>$\operatorname{Arg} z = 2\pi/3$.</p>
+    <p>$u_k = 2\left(\cos\left(\dfrac{2\pi/3 + 2\pi k}{4}\right) + i\sin\left(\dfrac{2\pi/3 + 2\pi k}{4}\right)\right)$, $k = 0\ldots3$.</p>
+    <p>$u_0 = 2(\cos\pi/6 + i\sin\pi/6) = 2(\sqrt3/2 + i\cdot1/2) = \sqrt3 + i$.</p>
+    <p>$u_1 = 2\left(\cos\left(\dfrac{2\pi/3 + 2\pi}{4}\right) + i\sin\left(\dfrac{2\pi/3 + 2\pi}{4}\right)\right) = 2(\cos2\pi/3 + i\sin2\pi/3) = 2(-1/2 + i\sqrt3/2) = -1 + \sqrt3 i$.</p>
+    <p>$u_2 = 2\left(\cos\left(\dfrac{2\pi/3 + 4\pi}{4}\right) + i\sin\left(\dfrac{2\pi/3 + 4\pi}{4}\right)\right) = 2(\cos7\pi/6 + i\sin7\pi/6) = 2(-\sqrt3/2 + i(-1/2)) = -\sqrt3 - i$.</p>
+    <p>$u_3 = 2\left(\cos\left(\dfrac{2\pi/3 + 6\pi}{4}\right) + i\sin\left(\dfrac{2\pi/3 + 6\pi}{4}\right)\right) = 2(\cos5\pi/3 + i\sin5\pi/3) = 2(1/2 + (-\sqrt3/2)i) = 1 - \sqrt3 i$.</p>
+    <p>Геометрически значения корней из комплексных чисел образуют правильный $n$-угольник, т.е. корень 4 степени — квадрат, корень кубич. — равносторонн. $\Delta$ и т.д.</p>
+
+    <h2>Решение иррациональных уравнений и неравенств</h2>
+    <p>$\sqrt{x + 12} = x$.</p>
+    <p>$x + 12 = x^2$.</p>
+    <p>$-x^2 + x + 12 = 0$.</p>
+    <p>$x^2 - x - 12 = 0$.</p>
+    <p>$x_1 = 4$.</p>
+    <p>$x_2 = -3$ — не корень.</p>
+    <p>ОДЗ: $x + 12 \ge 0$; $x \ge -12$.</p>
+
+    <figure>
+      <img src="../images/lekciya-23-foto-2.jpg" alt="Фото 2 — ОДЗ: x + 12 ≥ 0, x ≥ −12, числовая прямая">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+    <p>$\sqrt{x + 12} = x$.</p>
+    <p>$\begin{cases} x \ge 0 \\ x = 4 \\ x = -3 \end{cases}\Rightarrow x = 4$.</p>
+    <p>$\sqrt{f(x)} = g(x)\Leftrightarrow\begin{cases} g(x) \ge 0 \\ f(x) = g^2(x) \end{cases}$</p>
+    <p>$\sqrt{f(x)} &lt; g(x)\Leftrightarrow\left[\begin{array}{l} \begin{cases} g(x) &lt; 0 \\ \text{решений нет} \end{cases} \\ \begin{cases} f(x) &lt; g^2(x) \\ g(x) \ge 0 \\ f(x) \ge 0 \end{cases} \end{array}\right.$</p>
+    <p>$\sqrt{f(x)} &lt; g(x) = \begin{cases} g(x) \ge 0 \\ f(x) \ge 0 \\ f(x) &lt; g^2(x) \end{cases}$</p>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

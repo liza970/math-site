@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №14. Логарифмическая функция — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №14. Понятие логарифма. Логарифмическая функция и её свойства. Основные свойства логарифмов.</h1>
+    <p class="meta"><strong>Дата:</strong> 02.11.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <p>$\sqrt{a^2}=|a|$ из курса 8–9 класса.</p>
+    <p>$\log_b a=c\Leftrightarrow\begin{cases} b^c=a \\ b&gt;0 \\ a&gt;0 \\ b\ne1 \end{cases}$</p>
+    <p>1) $\log_a a=1$.</p>
+    <p>2) $\log_a 1=0$.</p>
+    <p>3) $\log_a a^n=n$.</p>
+
+    <h2>Вычислить</h2>
+    <p>1) $\log_4 128=x$.</p>
+    <p>$4^x=128$.</p>
+    <p>$2^{2x}=2^7$.</p>
+    <p>$2x=7$.</p>
+    <p>$x=3{,}5$.</p>
+    <p>Ответ: $3{,}5$.</p>
+
+    <p>2) $\log_{\sqrt3}(3\sqrt9)=x$.</p>
+    <p>$(\sqrt3)^x=3\sqrt9$.</p>
+    <p>$\sqrt a=a^{1/2}$, $\sqrt[m]{a^n}=a^{n/m}$.</p>
+    <p>$3^{1/2\cdot x}=3^{2/3}$.</p>
+    <p>$1/2\cdot x=2/3\ |\ \cdot6$.</p>
+    <p>$3x=4$.</p>
+    <p>$x=4/3$.</p>
+    <p>Ответ: $1\dfrac13$.</p>
+
+    <p>3) $\log_{1/2}(4\sqrt2)=x$.</p>
+    <p>$(1/2)^x=4\sqrt2$.</p>
+    <p>$2^{-x}=2^2\cdot2^{1/2}$.</p>
+    <p>$2^{-x}=2^{5/2}$.</p>
+    <p>$-x=5/2$.</p>
+    <p>$x=-5/2$.</p>
+
+    <h2>Рассмотрим $y=\log_2 x$, если $y=2^x$</h2>
+    <table class="values">
+      <tr><th>$x$</th><td>1/4</td><td>1/2</td><td>1</td><td>2</td><td>4</td><td>8</td></tr>
+      <tr><th>$y$</th><td>-2</td><td>-1</td><td>0</td><td>1</td><td>2</td><td>3</td></tr>
+    </table>
+    <p>$\log_2 1=0$.</p>
+    <p>$\log_2 2=1$.</p>
+    <p>$\log_2 4=2$.</p>
+    <p>$\log_2 8=3$.</p>
+    <p>$\log_2(1/2)=-1$.</p>
+    <p>$\log_2(1/4)=-2$.</p>
+
+    <figure>
+      <img src="../images/lekciya-14-foto-1.jpg" alt="Фото 1 — графики y = 2^x и y = log₂ x">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <p>Нетрудно увидеть, что функции $y=\log_2 x$ и $y=2^x$ являются обратимыми, причём область определения одной является областью значений другой. Более того, графики этих функций симметричны относительно графика функции $y=x$.</p>
+
+    <h2>Перечислим свойства функции $y=\log_a x$, $a&gt;1$</h2>
+    <p>1) $D(y)$: область опред. $(0;+\infty)$.</p>
+    <p>2) Функция не является ни чётной, ни нечётной $\Rightarrow$ она общего вида.</p>
+    <p>3) Функция возрастающая.</p>
+    <p>4) Функция не ограничена ни снизу, ни сверху.</p>
+    <p>5) Нет наим./наибольш. значений.</p>
+    <p>6) Функция непрерывна.</p>
+    <p>7) Область значений $E(y)=\mathbb R\ (-\infty;+\infty)$.</p>
+    <p>8) Выпукла вверх.</p>
+
+    <h2>Рассмотрим $y=\log_{1/2} x$</h2>
+    <table class="values">
+      <tr><th>$x$</th><td>1/8</td><td>1/4</td><td>1/2</td><td>1</td><td>2</td><td>4</td><td>8</td></tr>
+      <tr><th>$y$</th><td>3</td><td>2</td><td>1</td><td>0</td><td>-1</td><td>-2</td><td>-3</td></tr>
+    </table>
+    <p>$\log_{1/2}8=-3$.</p>
+    <p>$\log_{1/2}4=-2$.</p>
+    <p>$\log_{1/2}2=-1$.</p>
+    <p>$\log_{1/2}1=0$.</p>
+    <p>$\log_{1/2}(1/2)=1$.</p>
+
+    <figure>
+      <img src="../images/lekciya-14-foto-2.jpg" alt="Фото 2 — график y = log_{1/2} x">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+    <p>Все свойства идентичны, кроме:</p>
+    <p>1) Функция убывающая.</p>
+    <p>2) Выпукла вниз.</p>
+    <p>В теории логарифмов существует ряд «привилегированных» логарифмов. Такие логарифмы называются десятичные и натуральные:</p>
+    <p>$\log_{10}a=\lg a$ — десятичный.</p>
+    <p>$\log_e a=\ln a$ — натуральный.</p>
+
+    <h2>Приведём несколько примеров решения уравнений и неравенств</h2>
+    <p>1) $\log_{1/2}x=0$. $y=\log_{1/2}x$ и $y=0$: $x=1$.</p>
+    <p>2) $\log_{1/2}x&gt;0$: $x\in(0;1)$.</p>
+    <p>3) $\log_{1/2}x&lt;0$: $x\in(1;+\infty)$.</p>
+
+    <h2>Введём «самые мощные» свойства логарифмов</h2>
+    <p><strong>Т1.</strong> Пусть есть $\log_b a$ и $\log_b c$, и они определены, тогда $\log_b a+\log_b c=\log_b(ac)$. Условия: $a&gt;0$, $c&gt;0$, $b&gt;0$, $b\ne1$.</p>
+    <p><strong>Т2.</strong> Пусть определён $\log_b(ac)$, тогда $\log_b(ac)=\log_b|a|+\log_b|c|$.</p>
+    <p>$\log_2 14=\log_2[(-2)\cdot(-7)]=\log_2|-2|+\log_2|-7|$.</p>
+    <p>В 1 случае мы можем не ставить $|\ |$, но в обратном случае мы должны это сделать, чтобы не было $-$. </p>
+    <p><strong>Т3.</strong> Пусть определены $\log_c b$ и $\log_c a$, тогда $\log_c b-\log_c a=\log_c(b/a)$. Условия: $a&gt;0$, $c&gt;0$, $b&gt;0$, $b\ne1$.</p>
+    <p><strong>Т4.</strong> Пусть определён $\log_c(b/a)$, тогда $\log_c(b/a)=\log_c|b|-\log_c|a|$.</p>
+    <p><strong>Т5.</strong> Пусть определён $\log_a b$, тогда $\log_a(b^n)=n\log_a b$.</p>
+    <p>$\log_2 128=\log_2 2^7=7$.</p>
+    <p><strong>Т6.</strong> Пусть опред. $\log_a b$, тогда $\log_{a^n}b=1/n\log_a b$.</p>
+    <p>$\log_4 2=\log_{2^2}2=1/2\log_2 2$.</p>
+    <p>Когда Т5 не работает: $\log_a 4=\log_a(-2)^2\ne\ldots$ Т5 имеет важную оговорку: если степень подлог. чётная, то $\log_a b^{2k}=2k\log_a|b|$. Это замечание будет работать в случае нечётных выражений под знаком log.</p>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

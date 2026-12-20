@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №22. Доказательства основных свойств сопряжённого. Тригонометрическая форма записи комплексного числа. Умножение и деление в тригонометрической форме. Формула Муавра — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №22. Доказательства основных свойств сопряжённого. Тригонометрическая форма записи комплексного числа. Умножение и деление в тригонометрической форме. Формула Муавра. Вывод формулы синуса и косинуса двойного и тройного углов.</h1>
+    <p class="meta"><strong>Дата:</strong> 09.12.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <p>Доказательства основных свойств сопряженного.</p>
+    <p>Тригонометрическая форма записи комплексного числа.</p>
+    <p>Умножение и деление в тригонометр. форме.</p>
+    <p>Формула Муавра.</p>
+    <p>Вывод формулы синуса и косинуса двойного и тройного углов.</p>
+
+    <h2>Основные свойства сопряженного</h2>
+    <p>Пусть $z = a + ib$, тогда $\bar z = a - ib$.</p>
+    <p>Рассмотрим 1): $z + \bar z = a + ib + a - ib = 2a$.</p>
+    <p>2) $z\cdot\bar z = (a + ib)\cdot(a - ib) = a^2 - (ib)^2 = a^2 - i^2b^2 = a^2 + b^2$.</p>
+    <p>3) $\overline{z_1 + z_2} = \bar z_1 + \bar z_2$.</p>
+    <p>Доказательство:</p>
+    <p>Пусть $z_1 = a_1 + ib_1$, $z_2 = a_2 + ib_2$.</p>
+    <p>$z_1 + z_2 = (a_1 + a_2) + i(b_1 + b_2)$.</p>
+    <p>$\overline{z_1 + z_2} = (a_1 + a_2) - i(b_1 + b_2)$.</p>
+    <p>$\bar z_1 = a_1 - ib_1$.</p>
+    <p>$\bar z_2 = a_2 - ib_2$.</p>
+    <p>$\bar z_1 + \bar z_2 = (a_1 + a_2) + i(-b_1 - b_2) = (a_1 + a_2) - i(b_1 + b_2)$ ч.т.д.</p>
+    <p>4) $\overline{z_1\cdot z_2} = \bar z_1\cdot\bar z_2$.</p>
+    <p>$z_1\cdot z_2 = (a_1 + ib_1)\cdot(a_2 + ib_2) = a_1a_2 + ia_1b_2 + ib_1a_2 + i^2b_1b_2 = a_1a_2 - b_1b_2 + i(a_1b_2 + b_1a_2)$.</p>
+    <p>$\overline{z_1z_2} = (a_1a_2 - b_1b_2) - i(a_1b_2 + b_1a_2)$.</p>
+    <p>$\bar z_1 = a_1 - ib_1$.</p>
+    <p>$\bar z_2 = a_2 - ib_2$.</p>
+    <p>$\bar z_1\cdot\bar z_2 = (a_1 - ib_1)(a_2 - ib_2) = a_1a_2 - ia_1b_2 - ib_1a_2 + i^2b_1b_2 = (a_1a_2 - b_1b_2) - i(a_1b_2 + b_1a_2)$ ч.т.д.</p>
+    <p>5) $\overline{(z_1/z_2)} = \bar z_1/\bar z_2$.</p>
+
+    <h2>Тригонометрическая форма записи комплексного числа</h2>
+
+    <figure>
+      <img src="../images/lekciya-22-foto-1.jpg" alt="Фото 1 — чертёж на комплексной плоскости z(a, b), r, φ">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <p>$z = a + bi$.</p>
+    <p>$\begin{cases} \sin\varphi = b/r\Rightarrow b = r\sin\varphi \\ \cos\varphi = a/r\Rightarrow a = r\cos\varphi \end{cases}$</p>
+    <p>$z = r\cos\varphi + i\,r\sin\varphi$.</p>
+    <p>$z = r(\cos\varphi + i\sin\varphi)$.</p>
+    <p>По сути нам известны 2 буквы: $r$ и $\varphi$.</p>
+    <p>$r = \sqrt{a^2 + b^2}$.</p>
+    <p>Очевидно, что чтобы перевести из алгебраической в тригонометрическую, нужно найти $r$ и наименьший положительный угол $\varphi$ всегда из системы.</p>
+
+    <p>Пусть $z = 1 + \sqrt3 i$.</p>
+    <p>$r = \sqrt{1^2 + (\sqrt3)^2} = 2$.</p>
+    <p>$\begin{cases} \sin\varphi = \sqrt3/2 \\ \cos\varphi = 1/2 \end{cases}\Rightarrow\varphi = \pi/3 + 2\pi n$.</p>
+    <p>$z = 2(\cos\pi/3 + i\sin\pi/3)$.</p>
+
+    <p>$z = -2 - 2i$.</p>
+    <p>$r = \sqrt8 = 2\sqrt2$.</p>
+    <p>$\begin{cases} \sin\varphi = -2/(2\sqrt2) = -1/\sqrt2 = -\sqrt2/2 \\ \cos\varphi = -2/(2\sqrt2) = -1/\sqrt2 = -\sqrt2/2 \end{cases}\Rightarrow\varphi = 5\pi/4 + 2\pi n$.</p>
+    <p>$z = 2\sqrt2(\cos5\pi/4 + i\sin5\pi/4)$.</p>
+
+    <h2>Умножение тригоном. формула</h2>
+    <p>Пусть $z_1 = r_1(\cos\varphi_1 + i\sin\varphi_1)$, $z_2 = r_2(\cos\varphi_2 + i\sin\varphi_2)$.</p>
+    <p>$z_1\cdot z_2 = r_1(\cos\varphi_1 + i\sin\varphi_1)\cdot r_2(\cos\varphi_2 + i\sin\varphi_2) =$</p>
+    <p>$= r_1\cdot r_2(\cos\varphi_1\cos\varphi_2 + \cos\varphi_1\sin\varphi_2 + i\sin\varphi_1\cos\varphi_2 + i^2\sin\varphi_1\sin\varphi_2) = r_1\cdot r_2(\cos\varphi_1\cos\varphi_2 - \sin\varphi_1\sin\varphi_2 + i(\cos\varphi_1\sin\varphi_2 + \sin\varphi_1\cos\varphi_2)) =$</p>
+    <p>$= r_1r_2(\cos(\varphi_1 + \varphi_2) + i\sin(\varphi_1 + \varphi_2))$.</p>
+    <p>$z_1\cdot z_2 = r_1r_2(\cos(\varphi_1 + \varphi_2) + i\sin(\varphi_1 + \varphi_2))$.</p>
+    <p>В общем виде $z_1\cdot z_2\cdot\ldots\cdot z_n = r_1r_2\cdot\ldots\cdot r_n(\cos(\varphi_1 + \varphi_2 + \ldots + \varphi_n) + i\sin(\varphi_1 + \varphi_2 + \ldots + \varphi_n))$.</p>
+    <p>А именно $z_1 = z_2 = z$, в общем виде $z^n = r^n(\cos n\varphi + i\sin n\varphi)$ — ф. Муавра.</p>
+    <p>$z = r(\cos\varphi + i\sin\varphi)$.</p>
+    <p>$z\cdot z = z^2 = r^2(\cos2\varphi + i\sin2\varphi)$.</p>
+    <p>Пусть $r = 1$, тогда $z = (\cos\varphi + i\sin\varphi)$.</p>
+    <p>$z^2 = (\cos\varphi + i\sin\varphi)^2 = \cos2\varphi + i\sin2\varphi$.</p>
+    <p>$\cos^2\varphi + 2\cos\varphi\sin\varphi + (i\sin\varphi)^2 = \cos^2\varphi - \sin^2\varphi + i\,2\sin\varphi\cos\varphi = \cos2\varphi = \cos^2\varphi - \sin^2\varphi$.</p>
+    <p>$\sin2\varphi = 2\sin\varphi\cos\varphi$.</p>
+
+    <h2>Деление комплексных чисел</h2>
+    <p>$\dfrac{z_1}{z_2} = \dfrac{r_1(\cos\varphi_1 + i\sin\varphi_1)}{r_2(\cos\varphi_2 + i\sin\varphi_2)} = \dfrac{r_1(\cos\varphi_1 + i\sin\varphi_1)(\cos\varphi_2 - i\sin\varphi_2)}{r_2(\cos\varphi_2 + i\sin\varphi_2)(\cos\varphi_2 - i\sin\varphi_2)}$.</p>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

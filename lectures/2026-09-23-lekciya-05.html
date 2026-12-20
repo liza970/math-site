@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №5. Формулы приведения — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №5. Формулы приведения.</h1>
+    <p class="meta"><strong>Дата:</strong> 23.09.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <h2>Нахождение точек на тригонометрической окружности</h2>
+    <p>Найти положение точек: $\pi/6$, $19\pi/6$, $-7\pi/4$, $17\pi/6$, $13\pi/6$, $25\pi/6$, $37\pi/6$.</p>
+    <p>1. Перебираемся по окружности.</p>
+    <p>2. $19\pi/6=18\pi/6+\pi/6=3\pi+\pi/6=19\pi/6$.</p>
+
+    <figure>
+      <img src="../images/lekciya-05-foto-1.jpg" alt="Фото 1 — окружность с точками π/6, 13π/6, 25π/6, 37π/6, 19π/6">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <p>Из этой картинки закономерно вытекает следующее утверждение: все точки триг. окружности имеют следующий вид:</p>
+    <p>$x=t+2\pi n$, $n\in\mathbb Z$.</p>
+    <p>$x=\pi/6+2\pi n$, $n\in\mathbb Z$.</p>
+    <p>$n=1$: $x=\pi/6+2\pi\cdot1=13\pi/6$.</p>
+    <p>$n=2$: $x=\pi/6+4\pi=25\pi/6$.</p>
+
+    <figure>
+      <img src="../images/lekciya-05-foto-2.jpg" alt="Фото 2 — окружность с точкой -7π/4">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+    <h2>Формулы приведения. Вывод формулы cos разности двух аргументов</h2>
+    <p>1) $\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta$ (Формула приведения).</p>
+    <p>Прежде, чем мы выведем все остальные формулы, заметим следующий важный факт:</p>
+    <p>$\sin(-\alpha)=-\sin\alpha$, $\cos(-\alpha)=\cos\alpha$.</p>
+    <p>$\sin\dfrac{\pi}{6}=\dfrac12$, $\sin\left(-\dfrac{\pi}{6}\right)=-\dfrac12$.</p>
+    <p>$y=x^2$. Первое знакомство с функциями: $y=\cos x$, $y=\sin x$.</p>
+    <p>$y=\cos x$, $y=\sin\left(\dfrac{\pi}{2}+x\right)$.</p>
+    <p>Теперь мы готовы к выводу основного перечня формул:</p>
+    <p>2) $\cos(\alpha+\beta)=\cos(\alpha-(-\beta))=\cos\alpha\cos(-\beta)+\sin\alpha\sin(-\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta$.</p>
+    <p>$\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta$.</p>
+    <p>3) $\sin(\alpha+\beta)=\cos(90^\circ-(\alpha+\beta))=\cos(90^\circ-\alpha-\beta)=\cos((90^\circ-\alpha)-\beta)=\cos(90^\circ-\alpha)\cos\beta+\sin(90^\circ-\alpha)\sin\beta=\sin\alpha\cos\beta+\cos\alpha\sin\beta$.</p>
+    <p>$\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta$.</p>
+    <p>4) $\sin(\alpha-\beta)=\sin(\alpha+(-\beta))=\sin\alpha\cos(-\beta)+\sin(-\beta)\cos\alpha=\sin\alpha\cos\beta-\sin\beta\cos\alpha$.</p>
+    <p>$\sin(\alpha-\beta)=\sin\alpha\cos\beta-\cos\alpha\sin\beta$.</p>
+    <p>$\operatorname{tg}(\alpha+\beta)=\dfrac{\sin(\alpha+\beta)}{\cos(\alpha+\beta)}=\dfrac{\sin\alpha\cos\beta+\cos\alpha\sin\beta}{\cos\alpha\cos\beta-\sin\alpha\sin\beta}=\dfrac{\dfrac{\sin\alpha}{\cos\alpha}+\dfrac{\sin\beta}{\cos\beta}}{1-\dfrac{\sin\alpha}{\cos\alpha}\cdot\dfrac{\sin\beta}{\cos\beta}}=\dfrac{\operatorname{tg}\alpha+\operatorname{tg}\beta}{1-\operatorname{tg}\alpha\operatorname{tg}\beta}$.</p>
+    <p>$\operatorname{tg}(\alpha+\beta)=\dfrac{\operatorname{tg}\alpha+\operatorname{tg}\beta}{1-\operatorname{tg}\alpha\operatorname{tg}\beta}$.</p>
+    <p>Д/З: вывести $\operatorname{tg}(\alpha-\beta)$, $\operatorname{ctg}(\alpha+\beta)$, $\operatorname{ctg}(\alpha-\beta)$, $\sin^2\alpha$, $\operatorname{ctg}2\alpha$.</p>
+    <p>$\sin2\alpha$, $\cos2\alpha$. Формула двойного аргумента.</p>
+    <p>$\sin2\alpha=\sin(\alpha+\alpha)=\sin\alpha\cos\alpha+\sin\alpha\cos\alpha=2\sin\alpha\cos\alpha$.</p>
+    <p>$\sin2\alpha=2\sin\alpha\cos\alpha$.</p>
+    <p>$\cos2\alpha=\cos(\alpha+\alpha)=\cos\alpha\cos\alpha-\sin\alpha\sin\alpha=\cos^2\alpha-\sin^2\alpha$.</p>
+    <p>$\cos2\alpha=\cos^2\alpha-\sin^2\alpha$.</p>
+    <p>$\cos^2\alpha+\sin^2\alpha=1$; $\cos^2\alpha=1-\sin^2\alpha$; $\sin^2\alpha=1-\cos^2\alpha$.</p>
+    <p>$\cos2\alpha=1-\sin^2\alpha-\sin^2\alpha$.</p>
+    <p>$\cos2\alpha=\cos^2\alpha-(1-\cos^2\alpha)$.</p>
+    <p>1) $\cos2\alpha=1-2\sin^2\alpha$.</p>
+    <p>2) $\cos2\alpha=2\cos^2\alpha-1$.</p>
+    <p>3) $\cos2\alpha=1-2\sin^2\alpha$.</p>
+    <p>Тройной аргумент.</p>
+    <p>$\sin3\alpha=\sin(2\alpha+\alpha)=\sin2\alpha\cos\alpha+\cos2\alpha\sin\alpha=2\sin\alpha\cos\alpha\cos\alpha+(1-2\sin^2\alpha)\sin\alpha=2\sin\alpha\cos^2\alpha+\sin\alpha-2\sin^3\alpha=\sin\alpha(2\cos^2\alpha+1)-2\sin^3\alpha$.</p>
+    <p>(Стрелочка: Доделать.)</p>
+    <p>Решение простейших тригонометрических уравнений с помощью окружности.</p>
+    <p>$\sin x=\dfrac12$. Уравнение.</p>
+    <p>Вывод формул:</p>
+    <p>1) $\operatorname{tg}(\alpha-\beta)=\dfrac{\sin(\alpha-\beta)}{\cos(\alpha-\beta)}=\dfrac{\sin\alpha\cos\beta-\cos\alpha\sin\beta}{\cos\alpha\cos\beta+\sin\alpha\sin\beta}=\dfrac{\operatorname{tg}\alpha-\operatorname{tg}\beta}{1+\operatorname{tg}\alpha\operatorname{tg}\beta}$.</p>
+    <p>2) $\operatorname{ctg}(\alpha+\beta)=\dfrac{\cos(\alpha+\beta)}{\sin(\alpha+\beta)}=\dfrac{\cos\alpha\cos\beta-\sin\alpha\sin\beta}{\sin\alpha\cos\beta+\cos\alpha\sin\beta}=\dfrac{\operatorname{ctg}\alpha\operatorname{ctg}\beta-1}{\operatorname{ctg}\beta+\operatorname{ctg}\alpha}$.</p>
+    <p>3) $\operatorname{ctg}(\alpha-\beta)=\dfrac{\cos(\alpha-\beta)}{\sin(\alpha-\beta)}=\dfrac{\cos\alpha\cos\beta+\sin\alpha\sin\beta}{\sin\alpha\cos\beta-\cos\alpha\sin\beta}=\dfrac{\operatorname{ctg}\alpha\operatorname{ctg}\beta+1}{\operatorname{ctg}\beta-\operatorname{ctg}\alpha}$.</p>
+    <p>4) $\operatorname{tg}2\alpha=\operatorname{tg}(\alpha+\alpha)=\dfrac{2\operatorname{tg}\alpha}{1-\operatorname{tg}^2\alpha}$.</p>
+    <p>5) $\operatorname{ctg}2\alpha=\operatorname{ctg}(\alpha+\alpha)=\dfrac{\operatorname{ctg}\alpha\operatorname{ctg}\alpha-1}{\operatorname{ctg}\alpha+\operatorname{ctg}\alpha}=\dfrac{\operatorname{ctg}^2\alpha-1}{2\operatorname{ctg}\alpha}$.</p>
+
+    <h2>Вывод $\cos(\alpha-\beta)$ (геометрический)</h2>
+    <p>$A(\cos\alpha,\sin\alpha)$, $B(\cos\beta,\sin\beta)$.</p>
+    <p>$|AB|=\sqrt{(x_1-x)^2+(y_1-y)^2}$.</p>
+    <p>$AB^2=AO^2+OB^2-2AO\cdot OB\cos(\alpha-\beta)$.</p>
+    <p>$AB^2=2-2\cos(\alpha-\beta)$.</p>
+    <p>$|AB|=\sqrt{(\cos\beta-\cos\alpha)^2+(\sin\beta-\sin\alpha)^2}$.</p>
+
+    <figure>
+      <img src="../images/lekciya-05-foto-3.jpg" alt="Фото 3 — окружность с векторами OA, OB, углами α, β, α−β">
+      <figcaption>Фото 3</figcaption>
+    </figure>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

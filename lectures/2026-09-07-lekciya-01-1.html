@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №1.1. Графики. Продолжение — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №1.1. Графики. Продолжение.</h1>
+    <p class="meta"><strong>Дата:</strong> 07.09.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <h2>1</h2>
+    <p>$y=\dfrac{(x^2+4)(x-1)}{1-x}$.</p>
+    <p>$y=\dfrac{-(x^2+4)(1-x)}{1-x}$.</p>
+    <p>$y=-x^2-4$, $x\ne1$.</p>
+    <p>$x_{\text{вершин}}=0$, $y_{\text{вершин}}=-4$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>-3</td><td>-2</td><td>-1</td><td>0</td><td>1</td><td>2</td><td>3</td></tr>
+      <tr><th>$y$</th><td>-13</td><td>-8</td><td>-5</td><td>-4</td><td>-5</td><td>-8</td><td>-13</td></tr>
+    </table>
+    <p>↑ (выкол. точка)</p>
+
+    <figure>
+      <img src="../images/lekciya-01-1-foto-1.jpg" alt="Фото 1 — парабола с выколотой точкой">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <h2>2</h2>
+    <p>$y=\begin{cases} x^2+2x+3, & x\ge-3 \\ x+9, & x<-3 \end{cases}$</p>
+    <p>Такая функция называется кусочно заданной.</p>
+    <p>Ниж. ч.: $y=x+9$, $x<-3$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>-3</td><td>-4</td><td>-5</td></tr>
+      <tr><th>$y$</th><td>6</td><td>5</td><td>4</td></tr>
+    </table>
+    <p>↑ (выкол. точка)</p>
+    <p>Верх. ч.: $y=x^2+2x+3$, $x\ge-3$.</p>
+    <p>$x_в=-1$, $y_в=2$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>-3</td><td>-2</td><td>-1</td><td>0</td><td>1</td><td>2</td></tr>
+      <tr><th>$y$</th><td>6</td><td>3</td><td>2</td><td>3</td><td>6</td><td>11</td></tr>
+    </table>
+
+    <figure>
+      <img src="../images/lekciya-01-1-foto-3.jpg" alt="Фото 3 — кусочно заданная функция">
+      <figcaption>Фото 3</figcaption>
+    </figure>
+
+    <h2>3</h2>
+    <p>$y=|x^2+4x-5|$.</p>
+    <p>Построим $y=x^2+4x-5$.</p>
+    <p>$x_в=-2$, $y_в=-9$.</p>
+    <p>$x^2+4x-5=0$; $x_1=1$, $x_2=-5$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>-5</td><td>-4</td><td>-3</td><td>-2</td><td>-1</td><td>0</td><td>1</td></tr>
+      <tr><th>$y$</th><td>0</td><td>-5</td><td>-8</td><td>-9</td><td>-8</td><td>-5</td><td>0</td></tr>
+    </table>
+
+    <figure>
+      <img src="../images/lekciya-01-1-foto-2.jpg" alt="Фото 2 — график y = |x² + 4x - 5|">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+    <h2>4</h2>
+    <p>Построим череду графиков $(x-x_0)^2+(y-y_0)^2=R^2$.</p>
+    <p>$(x-1)^2+y^2=1$, центр $(1;0)$, $R=1$.</p>
+    <p>$(x-1)^2+y^2=1$, центр $(-1;0)$, $R=1$.</p>
+    <p>$y=\dfrac{1}{2}x^2-2$, $-2\le x\le2$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>-2</td><td>-1</td><td>0</td><td>1</td><td>2</td></tr>
+      <tr><th>$y$</th><td>0</td><td>-15</td><td>-2</td><td>-15</td><td>0</td></tr>
+    </table>
+
+    <figure>
+      <img src="../images/lekciya-01-1-foto-4.jpg" alt="Фото 4 — две окружности («сердечко»)">
+      <figcaption>Фото 4</figcaption>
+    </figure>
+
+    <h2>5</h2>
+    <p>Продолжение графиков (по фото 5: $-x^2-7x=0$, корни $x=0$, $x=-7$):</p>
+
+    <figure>
+      <img src="../images/lekciya-01-1-foto-5.jpg" alt="Фото 5 — график с корнями x = 0 и x = -7">
+      <figcaption>Фото 5</figcaption>
+    </figure>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

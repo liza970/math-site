@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №11. Показательная функция — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №11. Показательная функция. Простейшие показательные уравнения и неравенства.</h1>
+    <p class="meta"><strong>Дата:</strong> 14.10.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <h2>1) $f(x)=2^x$</h2>
+    <table class="values">
+      <tr><th>$x$</th><td>0</td><td>1</td><td>2</td><td>3</td><td>-1</td><td>-2</td><td>-3</td></tr>
+      <tr><th>$f(x)$</th><td>1</td><td>2</td><td>4</td><td>8</td><td>1/2</td><td>1/4</td><td>1/8</td></tr>
+    </table>
+    <p>(Если способ, пока что, с помощью которого мы это выводим — таблица.)</p>
+    <p>$a^{-n}=\dfrac{1}{a^n}$.</p>
+
+    <figure>
+      <img src="../images/lekciya-11-foto-1.jpg" alt="Фото 1 — графики y = 2^x и y = (1/2)^x">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <h2>Наши замечания</h2>
+    <p>1) График возрастает: если $x_2&gt;x_1$, то $2^{x_2}&gt;2^{x_1}$.</p>
+    <p>2) Ограничена снизу, не ограничена сверху.</p>
+    <p>3) Нет ни наибольшего, ни наименьшего значений.</p>
+    <p>4) $y=(1/2)^x$.</p>
+    <table class="values">
+      <tr><th>$x$</th><td>0</td><td>1</td><td>2</td><td>3</td><td>-1</td><td>-2</td><td>-3</td></tr>
+      <tr><th>$f(x)$</th><td>1</td><td>1/2</td><td>1/4</td><td>1/8</td><td>2</td><td>4</td><td>8</td></tr>
+    </table>
+    <p>1. График убывает.</p>
+    <p>2. Заметим, что оба графика симметричны относительно оси ординат ($y$). Это объясняется следующим фактом: $y=f(x)$ и $y=f(-x)$ симметричны относительно оси ординат ($y$); $y=f(x)$ и $y=-f(x)$ симметричны относительно оси абсцисс ($x$).</p>
+
+    <h2>Основные свойства $f(x)=2^x$</h2>
+    <p>1) $D(f):(-\infty;+\infty)$.</p>
+    <p>2) $E(f):(0;+\infty)$.</p>
+    <p>(Если $y=f(x)$ — чётная, то $f(-x)=f(x)$; если нечётная, то $f(-x)=-f(x)$. $f(x)=2^x$; $f(-x)=(1/2)^x=2^{-x}$.)</p>
+    <p>3) Функция является функцией общего вида, т.е. не является ни чётной, ни нечётной.</p>
+    <p>4) Функция возрастает.</p>
+    <p>5) Не ограничена сверху, ограничена снизу.</p>
+    <p>6) Не имеет ни наибольшего, ни наименьшего значений.</p>
+    <p>7) Непрерывна.</p>
+    <p>8) Функция выпукла вниз.</p>
+
+    <h2>3) Опишем свойства функции $y=(1/2)^x$</h2>
+    <p>4) $D(f):(-\infty;+\infty)$.</p>
+    <p>5) $E(f):(0;+\infty)$.</p>
+    <p>6) Функция общего вида.</p>
+    <p>7) Функция убывает.</p>
+    <p>8) Не ограничена сверху, ограничена снизу.</p>
+    <p>9) Нет ни наибольшего, ни наименьшего значений.</p>
+    <p>10) Непрерывна.</p>
+    <p>11) Выпукла вниз.</p>
+
+    <h2>Решение простейших показательных уравнений и неравенств</h2>
+    <p>1. $2^x=1$. Рассмотрим $f(x)=2^x$, $f(x)=1$.</p>
+    <p>$x=0$. Ответ: 0.</p>
+
+    <figure>
+      <img src="../images/lekciya-11-foto-2.jpg" alt="Фото 2 — график y = 2^x и прямая y = 1">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+    <p>2. Решим неравенство $2^x\ge4$. $y=2^x$, $y=4$.</p>
+    <p>(та часть от $2^x$ и почему $2^x$ больше 4.) $x\ge2$.</p>
+
+    <figure>
+      <img src="../images/lekciya-11-foto-3.jpg" alt="Фото 3 — график y = 2^x и y = 4, штриховка x ≥ 2">
+      <figcaption>Фото 3</figcaption>
+    </figure>
+
+    <p>Рассмотрим более аналитический подход:</p>
+    <p>$2^x=1$; $2^x=2^0$; $x=0$.</p>
+    <p>$2^x\ge4$; $2^x\ge2^2$; $x\ge2$.</p>
+    <p>Заметим, что возникает иллюзия «спускания нижнего числа», на самом деле так будем работать всегда (или почти всегда). Когда не будем:</p>
+    <p>$(1/2)^x\ge(1/2)^4$; $x\le4$.</p>
+    <p>$(1/2)^x\ge1/2\Rightarrow x\le1$.</p>
+    <p>$x\le1$.</p>
+
+    <figure>
+      <img src="../images/lekciya-11-foto-4.jpg" alt="Фото 4 — график y = (1/2)^x и прямая y = 1/2">
+      <figcaption>Фото 4</figcaption>
+    </figure>
+
+    <p>Теперь мы готовы сформулировать 3 факта:</p>
+    <p>1) Функцию вида $y=a^x$ (где $a&gt;0$; $a\ne1$, $x$ — любое число) называют показательной функцией. $a$ — основание; $a^x$ — показатель.</p>
+    <p>2) Если $a&gt;1$, то $a^t\wedge a^m\Rightarrow t\wedge m$ (все знаки не меняются).</p>
+    <p>3) Если $0&lt;a&lt;1$, то $a^t\wedge a^m\Rightarrow t\vee m$.</p>
+    <p>Во 2 и 3 замечаниях в роли $t$ и $m$ выступают числа, однако эту ситуацию можно обобщить на случай, если степени — многочлен. Тогда: если $a&gt;1$, то $a^{f(x)}\wedge a^{g(x)}\Rightarrow f(x)\wedge g(x)$; если $0&lt;a&lt;1$, то $a^{f(x)}\wedge a^{g(x)}\Rightarrow f(x)\vee g(x)$.</p>
+    <p>$2^{x^2+5x}\ge1$.</p>
+    <p>$2^{x^2+5x}\ge2^0$.</p>
+    <p>$x^2+5x\ge0$.</p>
+    <p>$x(x+5)\ge0$.</p>
+    <p>$x\in(-\infty;-5]\cup[0;+\infty)$.</p>
+
+    <figure>
+      <img src="../images/lekciya-11-foto-5.jpg" alt="Фото 5 — числовая прямая для x(x+5) ≥ 0">
+      <figcaption>Фото 5</figcaption>
+    </figure>
+
+    <h2>Д/З №23.13</h2>
+    <p>а) $\sin(\pi-x)=\sin x$.</p>
+    <p>$\sin(\alpha-\beta)=\cos\alpha-\cos\beta$.</p>
+    <p>$\sin(\alpha-\beta)=\sin\alpha\cos\beta-\sin\beta\cos\alpha$.</p>
+    <p>$\sin\pi\cdot\cos x-\sin x\cdot\cos\pi=\sin x$.</p>
+    <p>$0\cdot\cos x-\sin x\cdot(-1)=\sin x$.</p>
+    <p>$-1\cdot(-\sin x)=\sin x$.</p>
+    <p>$\sin x=\sin x$.</p>
+    <p>б) $\cos(\pi+x)=-\cos x$.</p>
+    <p>$\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta$.</p>
+    <p>$\cos\pi\cdot\cos x-\sin\pi\cdot\sin x=-\cos x$.</p>
+    <p>$-1\cdot\cos x-0\cdot\sin x=-\cos x$.</p>
+    <p>$-1\cdot\cos x=-\cos x$.</p>
+    <p>$-\cos x=-\cos x$.</p>
+    <p>в) $\operatorname{tg}(2\pi-x)=-\operatorname{tg}x$.</p>
+    <p>$\operatorname{tg}(\alpha+\beta)=\dfrac{\operatorname{tg}\alpha+\operatorname{tg}\beta}{1+\operatorname{tg}\alpha\operatorname{tg}\beta}$.</p>
+    <p>$\dfrac{\operatorname{tg}2\pi-\operatorname{tg}x}{1+\operatorname{tg}2\pi\operatorname{tg}x}=-\operatorname{tg}x$.</p>
+    <p>$\dfrac{0-\operatorname{tg}x}{1-0\cdot\operatorname{tg}x}=-\operatorname{tg}x$.</p>
+    <p>$-\operatorname{tg}x=-\operatorname{tg}x$.</p>
+    <p>г) $\operatorname{ctg}(\pi-x)=-\operatorname{ctg}x$.</p>
+    <p>$\operatorname{ctg}(\pi-x)=\dfrac{\cos(\pi-x)}{\sin(\pi-x)}=\dfrac{\cos\pi\cos x+\sin\pi\sin x}{\sin\pi\cos x-\sin x\cos\pi}=\dfrac{-1\cdot\cos x+0\cdot\sin x}{0\cdot\cos x-\sin x\cdot(-1)}=-\dfrac{\cos x}{\sin x}=-\operatorname{ctg}x$.</p>
+    <p>$-\operatorname{ctg}x=-\operatorname{ctg}x$.</p>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

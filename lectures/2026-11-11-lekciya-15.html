@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №15. Показательные неравенства уровня ЕГЭ — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №15. Решение показательных неравенств уровня проф. ЕГЭ по математике.</h1>
+    <p class="meta"><strong>Дата:</strong> 11.11.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <h2>Пример 1</h2>
+    <p>$\dfrac{2}{5^x-1}+\dfrac{5^x-2}{5^x-3}\ge2$.</p>
+    <p>Пусть $5^x=t$, $t&gt;0$.</p>
+    <p>$\dfrac{2}{t-1}+\dfrac{t-2}{t-3}\ge2\ |\ \cdot(t^2-4t+3)$.</p>
+    <p>$\dfrac{2t-6+t^2-3t-2t^2+8t-6}{(t-1)(t-3)}\ge0$.</p>
+    <p>$\dfrac{-t^2+7t-10}{(t-1)(t-3)}\ge0\ |\ \cdot(-1)$.</p>
+    <p>$\dfrac{t^2-7t+10}{(t-1)(t-3)}\le0$.</p>
+    <p>$\dfrac{(t-2)(t-5)}{(t-1)(t-3)}\le0$.</p>
+    <p>$\begin{cases} 1&lt;t\le2 \\ 3&lt;t\le5 \end{cases}$</p>
+
+    <figure>
+      <img src="../images/lekciya-15-foto-1.jpg" alt="Фото 1 — числовая прямая для t (точки 1, 2, 3, 5)">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <p>$\Rightarrow\begin{cases} 1&lt;5^x\le2 \\ 3&lt;5^x\le5 \end{cases}$</p>
+    <p>$\Rightarrow\begin{cases} 5^0&lt;5^x\le5^{\log_5 2} \\ 5^{\log_5 3}&lt;5^x\le5^1 \end{cases}$</p>
+    <p>$a=b^{\log_b a}$.</p>
+    <p>$\Rightarrow\begin{cases} 0&lt;x\le\log_5 2 \\ \log_5 3&lt;x\le1 \end{cases}$</p>
+    <p>$x\in(0;\log_5 2]\cup(\log_5 3;1]$.</p>
+
+    <figure>
+      <img src="../images/lekciya-15-foto-2.jpg" alt="Фото 2 — числовая прямая с точками 0, log₅2, log₅3, 1">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+    <h2>Пример 2</h2>
+    <p>$\dfrac{3^x}{3^x-3}+\dfrac{3^x+1}{3^x-2}+\dfrac{5}{9^x-5\cdot3^x+6}\le0$.</p>
+    <p>Пусть $3^x=t$, $t&gt;0$.</p>
+    <p>$\dfrac{t}{t-3}+\dfrac{t+1}{t-2}+\dfrac{5}{t^2-5t+6}\le0$.</p>
+    <p>$\dfrac{t}{t-3}+\dfrac{t+1}{t-2}+\dfrac{5}{(t-2)(t-3)}\le0$.</p>
+    <p>$\dfrac{t^2-2t+t^2-2t-3+5}{(t-2)(t-3)}\le0$.</p>
+    <p>$\dfrac{2t^2-4t+2}{(t-2)(t-3)}\le0$.</p>
+    <p>$\dfrac{t^2-2t+1}{(t-2)(t-3)}\le0$.</p>
+    <p>$\dfrac{(t-1)^2}{(t-2)(t-3)}\le0$.</p>
+
+    <figure>
+      <img src="../images/lekciya-15-foto-3.jpg" alt="Фото 3 — числовая прямая для t (точки 1, 2, 3)">
+      <figcaption>Фото 3</figcaption>
+    </figure>
+
+    <p>$\left[\begin{array}{l} t=1 \\ 2&lt;t&lt;3 \end{array}\right.$</p>
+    <p>$\left[\begin{array}{l} 3^x=1 \\ 3^{\log_3 2}&lt;3^x&lt;3^1 \end{array}\right.$</p>
+    <p>$x=0$; $\log_3 2&lt;x&lt;1$.</p>
+    <p>$x\in\{0\}\cup(\log_3 2;1)$.</p>
+
+    <h2>Метод рационализации при решении показательных неравенств</h2>
+    <p>Пусть есть множитель $(a^{f(x)}-a^{g(x)})$. Знак выражения $(a^{f(x)}-a^{g(x)})$ совпадает со знаком выражения $(a-1)(f(x)-g(x))$.</p>
+    <p>$\dfrac{(x-1)(2^{x^2}-16)}{2x+6}\ge0$.</p>
+    <p>$\dfrac{(x-1)(2^{x^2}-2^4)}{2x+6}\ge0$.</p>
+    <p>$\dfrac{(x-1)(x^2-4)}{2x+6}\ge0$.</p>
+    <p>$\dfrac{(x-1)(x-2)(x+2)}{2x+6}\ge0$.</p>
+
+    <h2>Пример 3</h2>
+    <p>Пусть $2^{x^2}=t$, $t&gt;0$.</p>
+    <p>$\dfrac{x^3+x^2-x-1}{4^{x^2}-8\cdot2^{x^2}+16}\ge0$.</p>
+    <p>$\dfrac{x^2(x+1)-(x+1)}{t^2-8t+16}\ge0$.</p>
+    <p>$\dfrac{(x+1)(x^2-1)}{(t-4)^2}\ge0$.</p>
+    <p>$\dfrac{(x+1)^2(x-1)}{(2^{x^2}-2^2)^2}\ge0$.</p>
+    <p>$\dfrac{(x+1)^2(x-1)}{(x^2-2)^2}\ge0$.</p>
+    <p>$\dfrac{(x+1)^2(x-1)}{(x-\sqrt2)^2(x+\sqrt2)^2}\ge0$.</p>
+
+    <figure>
+      <img src="../images/lekciya-15-foto-4.jpg" alt="Фото 4 — числовая прямая с точками -√2, -1, 1">
+      <figcaption>Фото 4</figcaption>
+    </figure>
+
+    <p>$x\in\{-1\}\cup[1;\sqrt2)\cup(\sqrt2;+\infty)$.</p>
+
+    <h2>Пример 4</h2>
+    <p>$\dfrac{3}{(2^{2-x^2}-1)^2}-\dfrac{4}{2^{2-x^2}-1}+1\ge0$.</p>
+    <p>Пусть $2^{2-x^2}-1=t$.</p>
+    <p>$\dfrac{3}{t^2}-\dfrac{4}{t}+1\ge0$ ($t\ne0$).</p>
+    <p>$\dfrac{3-4t+t^2}{t^2}\ge0$.</p>
+
+    <figure>
+      <img src="../images/lekciya-15-foto-5.jpg" alt="Фото 5 — числовая прямая для t (точки 0, 1, 3)">
+      <figcaption>Фото 5</figcaption>
+    </figure>
+
+    <p>$\begin{cases} t\le1 \\ t\ne0 \\ t\ge3 \end{cases}$</p>
+    <p>$\Rightarrow\begin{cases} 2^{2-x^2}-1\le1 \\ 2^{2-x^2}-1\ne0 \\ 2^{2-x^2}-1\ge3 \end{cases}$</p>
+    <p>$\Rightarrow\begin{cases} 2^{2-x^2}\le2 \\ 2^{2-x^2}\ne2^0 \\ 2^{2-x^2}\ge2^2 \end{cases}$</p>
+    <p>$\Rightarrow\begin{cases} 1-x^2\le0 \\ (\sqrt2-x)(\sqrt2+x)\ne0 \\ x^2\le0 \end{cases}$</p>
+    <p>$\Rightarrow\begin{cases} (1-x)(1+x)\le0 \\ (\sqrt2-x)(\sqrt2+x)\ne0 \\ x=0 \end{cases}$</p>
+    <p>$\Rightarrow\begin{cases} (1-x)(1+x)\le0 \\ x\ne\sqrt2 \\ x\ne-\sqrt2 \\ x=0 \end{cases}$</p>
+
+    <h2>Д/З</h2>
+    <p>$\dfrac{2x^3+9x^2-3x-1}{6x^2-43x^2+4}\ge0$.</p>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>

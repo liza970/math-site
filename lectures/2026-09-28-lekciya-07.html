@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лекция №7. Сложные тригонометрические уравнения — Лекции по математике</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <a class="back-link" href="../index.html">← К списку лекций</a>
+
+  <header class="lecture-header">
+    <h1>Лекция №7. Знакомство с более сложными тригонометрическими уравнениями.</h1>
+    <p class="meta"><strong>Дата:</strong> 28.09.2026</p>
+  </header>
+
+  <article class="lecture">
+
+    <p>Прежде, чем мы рассмотрим триг. уравнения более сложного порядка, выведем формулы понижения степени:</p>
+    <p>$\cos2\alpha=2\cos^2\alpha-1$; $\cos2\alpha=1-2\sin^2\alpha$.</p>
+    <p>Выразим $\cos^2\alpha$: $2\cos^2\alpha=\cos2\alpha+1$; $\cos^2\alpha=\dfrac{\cos2\alpha+1}{2}$.</p>
+    <p>Выразим $\sin^2\alpha$: $2\sin^2\alpha=-\cos2\alpha+1$; $\sin^2\alpha=\dfrac{1-\cos2\alpha}{2}$.</p>
+
+    <h2>Решить уравнение и отобрать корни на $[-7\pi/2,\,-2\pi]$</h2>
+    <p>$\cos2x+\cos(-x)=0$.</p>
+    <p>$\cos2x+\cos x=0$.</p>
+    <p>$2\cos^2 x-1+\cos x=0$.</p>
+    <p>$2\cos^2 x+\cos x-1=0$.</p>
+    <p>Пусть $\cos x=t$, $-1\le t\le1$.</p>
+    <p>$2t^2+t-1=0$.</p>
+    <p>$\left[\begin{array}{l} t=-1 \\ t=1/2 \end{array}\right.$</p>
+    <p>$\cos x=-1$: $x=\pi+2\pi n$, $n\in\mathbb Z$.</p>
+    <p>$\cos x=1/2$: $x=\pm\pi/3+2\pi n$, $n\in\mathbb Z$.</p>
+    <p>Существует несколько способов отборки корней: с помощью двойного неравенства, круга, числовой прямой и графика функции. Мы освоили только первые 3.</p>
+    <p>Отберём корни с помощью…</p>
+
+    <h2>I) Отберём корни</h2>
+    <p>1. Пусть $x=\pi+2\pi n$:</p>
+    <p>$-7\pi/2\le\pi+2\pi n\le-2\pi$.</p>
+    <p>Вычитаем $\pi$: $-7\pi/2-\pi\le2\pi n\le-2\pi-\pi$.</p>
+    <p>$-9\pi/2\le2\pi n\le-3\pi$.</p>
+    <p>$-9/4\le n\le-3/2$.</p>
+    <p>$-2\dfrac14\le n\le-1\dfrac12$.</p>
+    <p>$n=-2$.</p>
+    <p>$x=\pi+2\pi(-2)=-3\pi$.</p>
+
+    <p>2. Пусть $x=\pi/3+2\pi n$:</p>
+    <p>$-7\pi/2\le\pi/3+2\pi n\le-2\pi$.</p>
+    <p>Вычитаем $\pi/3$: $-23\pi/6\le2\pi n\le-7\pi/3$.</p>
+    <p>$-23/12\le n\le-7/6$.</p>
+    <p>$-1\dfrac{11}{12}\le n\le-1\dfrac16$.</p>
+    <p>Решений нет.</p>
+
+    <p>3. Пусть $x=-\pi/3+2\pi n$:</p>
+    <p>$-7\pi/2\le-\pi/3+2\pi n\le-2\pi$.</p>
+    <p>Прибавляем $\pi/3$: $-7\pi/2+\pi/3\le2\pi n$.</p>
+    <p>$-19\pi/6\le2\pi n$.</p>
+    <p>$-19\pi/6:2\pi\le n\le-5\pi/3:2\pi$.</p>
+    <p>$-19/12\le n\le-5/6$.</p>
+    <p>$n=-1$.</p>
+    <p>$x=-\pi/3+2\pi(-1)=-7\pi/3$.</p>
+
+    <h2>II) Начертили окруж.</h2>
+    <p>От центр до прав. в $+$ направ.</p>
+    <p>$x_2=-3\pi$.</p>
+    <p>$-7\pi/2=-3{,}5\pi$.</p>
+    <p>$3{,}5\pi$, $-3\pi$, $-2\pi$.</p>
+    <p>$x_1=-2\pi-\pi/3=-7\pi/3$ — не подходит (к точке $-7\pi/2$).</p>
+
+    <figure>
+      <img src="../images/lekciya-07-foto-2.jpg" alt="Фото 2 — окружность с отбором корней (пример 1)">
+      <figcaption>Фото 2</figcaption>
+    </figure>
+
+    <h2>Пример 2</h2>
+    <p>$2\sin^2(3\pi/2+x)+\cos(\pi-x)=0$, $[-2\pi;-\pi/2]$.</p>
+    <p>Функция меняется, т.к. $3\pi/2$.</p>
+    <p>Во 2 чет. $\cos$ отрицателен — ставим минус.</p>
+    <p>$2\cos^2 x-\cos x=0$.</p>
+    <p>Вынесем $\cos x$: $\cos x\cdot(2\cos x-1)=0$.</p>
+    <p>$\cos x=0$ или $\cos x=1/2$.</p>
+    <p>$x_1=\pi/2+\pi n$, $n\in\mathbb Z$.</p>
+    <p>$x_2=\pm\pi/3+2\pi n$, $n\in\mathbb Z$.</p>
+    <p>$x_2=-\pi/2$.</p>
+    <p>$x_1=-2\pi+\pi/2=-4\pi/2+\pi/2=-3\pi/2$.</p>
+    <p>$x_3=-2\pi+\pi/3=-5\pi/3$.</p>
+
+    <figure>
+      <img src="../images/lekciya-07-foto-3.jpg" alt="Фото 3 — окружность с отбором корней (пример 2)">
+      <figcaption>Фото 3</figcaption>
+    </figure>
+
+    <h2>Пример 3</h2>
+    <p>$2\sin(x+\pi/6)-2\sqrt3\cos^2 x=\cos x-2\sqrt3$, $[-5\pi/2;-\pi]$.</p>
+    <p>$\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta$.</p>
+    <p>$2(\sin x\cos\pi/6+\sin\pi/6\cos x)-2\sqrt3\cos^2 x=\cos x-2\sqrt3$.</p>
+    <p>$2(\sin x\cdot\sqrt3/2+1/2\cdot\cos x)-2\sqrt3\cos^2 x=\cos x-2\sqrt3$.</p>
+    <p>$\sqrt3\sin x+\cos x-2\sqrt3\cos^2 x-\cos x+2\sqrt3=0$.</p>
+    <p>$\sqrt3\sin x-2\sqrt3(1-\sin^2 x)+2\sqrt3=0$.</p>
+    <p>$\sqrt3\sin x-2\sqrt3+2\sqrt3\sin^2 x+2\sqrt3=0\ |\ :\sqrt3$.</p>
+    <p>$\sin x+2\sin^2 x=0$.</p>
+    <p>$\sin x(1+2\sin x)=0$.</p>
+    <p>$\sin x=0$: $x_1=\pi n$, $n\in\mathbb Z$.</p>
+    <p>$\sin x=-1/2$: $\left[\begin{array}{l} x=-\pi/6+2\pi n \\ x=-5\pi/6+2\pi n \end{array}\right.$, $n\in\mathbb Z$.</p>
+    <p>$x_1=-13\pi/6$.</p>
+    <p>$x_2=-2\pi$.</p>
+    <p>$x_3=-\pi$.</p>
+    <p>$x_1=-2\pi-\pi/6=-13\pi/6$.</p>
+    <p>$x_2=-2\pi$.</p>
+    <p>$x_3=-\pi$.</p>
+
+    <figure>
+      <img src="../images/lekciya-07-foto-1.jpg" alt="Фото 1 — окружность с отбором корней (пример 3)">
+      <figcaption>Фото 1</figcaption>
+    </figure>
+
+    <h2>Дополнительный пример</h2>
+    <p>$\sqrt2\sin(x+\pi/4)+2\sin^2 x=\sin x+2$.</p>
+
+  </article>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← К списку лекций</a></p>
+  </footer>
+</body>
+</html>
